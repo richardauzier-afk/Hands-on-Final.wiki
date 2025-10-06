@@ -2,6 +2,14 @@
 
 ### Visão geral do projeto
 
+- **Proposta:** Desenvolvimento de uma funcionalidade
+que utiliza um modelo de linguagem (LLM) para gerar resumos
+inteligentes offline das notificações recebidas no dispositivo.
+Nesse sentido, o sistema não apresentará as notificações
+somente de forma padrão, mas também irá gerar resumos
+concisos, destacando as partes mais importantes e relevantes
+da mensagem, sem sobrecarregar a interface.
+
 ### Integrantes da equipe e suas funções
 
 - **Leila Caroline**: Engenheira de Integração de Notificações
