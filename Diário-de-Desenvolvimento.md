@@ -1,13 +1,16 @@
 ## 29/09/2025
 
 **Presentes**: 
+
 **Resumo do trabalho**: 
 
 
 ## 1/10/2025
 
 **Presentes**: 
+
 **Resumo do trabalho**: 
+
 - Instalação do AOSP no Moto G100: Paulo Tiago
 - Estudo do aplicativo de referência Gallery: Laiana Pinho
 
@@ -15,7 +18,9 @@
 ## 03/10/2025
 
 **Presentes**: Laiana Pinho, Leila Caroline, Paulo Tiago e Sara Júlia
+
 **Resumo do trabalho**: 
+
 - Realização da apresentação do primeiro ciclo: Planejamento inicial
 - Conclusão dos Laboratórios de AOSP 2: Leila Caroline, Paulo Tiago
 
@@ -23,6 +28,8 @@
 ## 06/10/2025
 
 **Presentes**: Richard Auzier, Leila Caroline
+
 **Resumo do trabalho**: 
+
 - Atualização da wiki e do Diário de desenvolvimento: Leila Caroline e Richard Auzier
 - Criação do Kanban com as atividades da equipe: Laiana Pinho 
