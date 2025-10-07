@@ -14,6 +14,8 @@
 - Instalação do AOSP no Moto G100: Paulo Tiago
 - Estudo do aplicativo de referência Gallery: Laiana Pinho
 
+**Problemas encontrados e soluções tentadas**:
+
 
 ## 03/10/2025
 
@@ -24,6 +26,7 @@
 - Realização da apresentação do primeiro ciclo: Planejamento inicial
 - Conclusão dos Laboratórios de AOSP 2: Leila Caroline, Paulo Tiago
 
+**Problemas encontrados e soluções tentadas**:
 
 ## 06/10/2025
 
@@ -33,3 +36,5 @@
 
 - Atualização da wiki e do Diário de desenvolvimento: Leila Caroline e Richard Auzier
 - Criação do Kanban com as atividades da equipe: Laiana Pinho 
+
+**Problemas encontrados e soluções tentadas**:
