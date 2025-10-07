@@ -4,6 +4,11 @@
 
 **Resumo do trabalho**: 
 
+**Problemas encontrados e soluções tentadas**:
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
 
 ## 01/10/2025
 
@@ -16,6 +21,9 @@
 
 **Problemas encontrados e soluções tentadas**:
 
+**Próximos passos**:
+
+**Imagens dos resultados**:
 
 ## 03/10/2025
 
@@ -28,6 +36,10 @@
 
 **Problemas encontrados e soluções tentadas**:
 
+**Próximos passos**:
+
+**Imagens dos resultados**:
+
 ## 06/10/2025
 
 **Presentes**: Richard Auzier, Leila Caroline
@@ -38,3 +50,7 @@
 - Criação do Kanban com as atividades da equipe: Laiana Pinho 
 
 **Problemas encontrados e soluções tentadas**:
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
