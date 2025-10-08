@@ -58,7 +58,7 @@
 
 ## 08/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
 
 **Resumo do trabalho**: 
 
