@@ -58,7 +58,7 @@
 
 ## 08/10/2025
 
-**Presentes**: Richard Auzier
+**Presentes**: Richard Auzier, Paulo Araujo
 
 **Resumo do trabalho**: 
 
