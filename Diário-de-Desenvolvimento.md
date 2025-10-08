@@ -54,3 +54,17 @@
 **Próximos passos**:
 
 **Imagens dos resultados**:
+
+
+## 08/10/2025
+
+**Presentes**: Richard Auzier
+
+**Resumo do trabalho**: 
+
+
+**Problemas encontrados e soluções tentadas**:
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
