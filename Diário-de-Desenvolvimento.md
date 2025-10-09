@@ -61,7 +61,7 @@
 **Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
 
 **Resumo do trabalho**: 
-
+- Escrever o Android.bp: Laiana e Sarah
 
 **Problemas encontrados e soluções tentadas**:
 
