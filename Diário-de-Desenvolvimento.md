@@ -64,6 +64,9 @@
 - Integrar a biblioteca LiteRT-LM ao sistema de build do Android (Soong): Laiana e Sarah
 
 **Problemas encontrados e soluções tentadas**:
+1. Faltavam Pastas de Bibliotecas Externas. Solução: Removemos essas bibliotecas do Android.bp por enquanto.
+2. O git clone só trouxe bibliotecas ARM64, faltavam as bibliotecas x86_64 que nao estavam sendo encontradas durante o build. Solução: Baixamos o ZIP com as bibliotecas x86_64 do GitHub e copiamos para a pasta litert-lm dentro do aosp.
+3. Sistema Tentava Compilar para o Computador (Host). Solução: Direcionamos a compilaçao so para o Android, não para Linux.
 
 **Próximos passos**: Veriricar se a biblioteca realmente compilou no adb shell do emulador
 
