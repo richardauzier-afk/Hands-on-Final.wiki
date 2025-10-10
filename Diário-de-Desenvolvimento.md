@@ -61,14 +61,14 @@
 **Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
 
 **Resumo do trabalho**: 
-- Escrever o Android.bp: Laiana e Sarah
+- Integrar a biblioteca LiteRT-LM ao sistema de build do Android (Soong): Laiana e Sarah
 
 **Problemas encontrados e soluções tentadas**:
 
-**Próximos passos**:
+**Próximos passos**: Veriricar se a biblioteca realmente compilou no adb shell do emulador
 
-**Imagens dos resultados**:
-
+**Imagens dos resultados**: 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a4d5621e-6bdd-4f45-a20c-d8a2cd94594b" />
 
 
 ## 10/10/2025
