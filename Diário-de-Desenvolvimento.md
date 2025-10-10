@@ -68,7 +68,7 @@
 2. O git clone só trouxe bibliotecas ARM64, faltavam as bibliotecas x86_64 que nao estavam sendo encontradas durante o build. Solução: Baixamos o ZIP com as bibliotecas x86_64 do GitHub e copiamos para a pasta litert-lm dentro do aosp.
 3. Sistema Tentava Compilar para o Computador (Host). Solução: Direcionamos a compilaçao so para o Android, não para Linux.
 
-**Próximos passos**: Veriricar se a biblioteca realmente compilou no adb shell do emulador
+**Próximos passos**: Validar a presença da biblioteca no sistema de arquivos do emulador via ADB shell.
 
 **Imagens dos resultados**: 
 <img width="804" height="672" alt="image" src="https://github.com/user-attachments/assets/724466db-a2c9-4fc1-a99a-f78b3d581367" />
