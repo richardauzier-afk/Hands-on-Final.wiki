@@ -68,7 +68,8 @@
 **Próximos passos**: Veriricar se a biblioteca realmente compilou no adb shell do emulador
 
 **Imagens dos resultados**: 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a4d5621e-6bdd-4f45-a20c-d8a2cd94594b" />
+<img width="1863" height="678" alt="image" src="https://github.com/user-attachments/assets/f669c32c-41b7-472a-9c96-e6d8befc5a90" />
+
 
 
 ## 10/10/2025
