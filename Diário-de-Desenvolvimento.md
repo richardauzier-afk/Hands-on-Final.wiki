@@ -77,7 +77,7 @@
 
 ## 10/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Leila Caroline
 
 **Resumo do trabalho**: 
 
