@@ -68,3 +68,18 @@
 **Próximos passos**:
 
 **Imagens dos resultados**:
+
+
+
+## 10/10/2025
+
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
+
+**Resumo do trabalho**: 
+
+
+**Problemas encontrados e soluções tentadas**:
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
