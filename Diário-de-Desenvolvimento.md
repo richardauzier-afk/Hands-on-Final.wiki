@@ -79,7 +79,7 @@
 
 ## 10/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Leila Caroline
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Leila Caroline, Sarah Júlia
 
 **Resumo do trabalho**: Continuação da Integração a biblioteca LiteRT-LM ao sistema de build do Android (Soong), aparentemente o build nao funcionou no dia 08/10/2025
 
