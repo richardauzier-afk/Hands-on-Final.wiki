@@ -61,6 +61,7 @@
 **Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
 
 **Resumo do trabalho**: 
+- Testes com a Biblioteca LiteRT-LM
 - Integrar a biblioteca LiteRT-LM ao sistema de build do Android (Soong): Laiana e Sarah
 
 **Problemas encontrados e soluções tentadas**:
@@ -72,6 +73,7 @@
 
 **Imagens dos resultados**: 
 <img width="804" height="672" alt="image" src="https://github.com/user-attachments/assets/724466db-a2c9-4fc1-a99a-f78b3d581367" />
+<img width="1221" height="206" alt="image" src="https://github.com/user-attachments/assets/2ee9b9cf-e08f-495e-9024-77e4ad2fcaac" />
 
 
 
