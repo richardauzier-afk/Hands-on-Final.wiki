@@ -82,7 +82,7 @@
 **Resumo do trabalho**: Continuação da Integração a biblioteca LiteRT-LM ao sistema de build do Android (Soong), aparentemente o build nao funcionou no dia 08/10/2025
 
 
-**Problemas encontrados e soluções tentadas**: 
+**Problemas encontrados e soluções tentadas**: O Abseil no AOSP só compila para HOST (Linux/Windows desktop), não para Android.
 
 **Próximos passos**:
 
