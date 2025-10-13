@@ -89,3 +89,16 @@
 **Próximos passos**:
 
 **Imagens dos resultados**:
+
+
+## 13/10/2025
+
+**Presentes**: Richard Auzier, Leila Caroline
+
+**Resumo do trabalho**: 
+
+**Problemas encontrados e soluções tentadas**: 
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
