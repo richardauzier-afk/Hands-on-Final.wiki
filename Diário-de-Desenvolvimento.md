@@ -102,3 +102,15 @@
 **Próximos passos**: 
 
 **Imagens dos resultados**:
+
+## 15/10/2025
+
+**Presentes**: Richard Auzier
+
+**Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard)
+
+**Problemas encontrados e soluções tentadas**: 
+
+**Próximos passos**: 
+
+**Imagens dos resultados**:
