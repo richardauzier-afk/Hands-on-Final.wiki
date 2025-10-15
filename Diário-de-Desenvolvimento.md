@@ -95,10 +95,10 @@
 
 **Presentes**: Richard Auzier, Leila Caroline
 
-**Resumo do trabalho**: 
+**Resumo do trabalho**: Leitura e estudo do manager de notificações
 
 **Problemas encontrados e soluções tentadas**: 
 
-**Próximos passos**:
+**Próximos passos**: 
 
 **Imagens dos resultados**:
