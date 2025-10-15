@@ -83,10 +83,12 @@
 
 **Resumo do trabalho**: Continuação da Integração a biblioteca LiteRT-LM ao sistema de build do Android (Soong), aparentemente o build nao funcionou no dia 08/10/2025
 
+Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu compilar a biblioteca LiteRT em uma máquina Linux para a arquitetura do Android (ARM-64). O arquivo compilado foi inserido no Android e conseguimos realizar a inferência diretamente no celular. 
+
 
 **Problemas encontrados e soluções tentadas**: O Abseil no AOSP só compila para HOST (Linux/Windows desktop), não para Android.
 
-**Próximos passos**:
+**Próximos passos**: Compilar o AOSP com a biblioteca compilada
 
 **Imagens dos resultados**:
 
