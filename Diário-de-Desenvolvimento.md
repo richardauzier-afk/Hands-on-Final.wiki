@@ -107,11 +107,13 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 ## 15/10/2025
 
-**Presentes**: Richard Auzier
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
 
 **Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard)
 
 **Problemas encontrados e soluções tentadas**: 
+
+
 
 **Próximos passos**: 
 
