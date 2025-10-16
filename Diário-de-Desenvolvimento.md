@@ -107,7 +107,7 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 ## 15/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
 
 **Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard);
 
@@ -117,6 +117,6 @@ Pesquisa sobre o funcionamento do pipeline de notificações no Android, envolve
 
 
 
-**Próximos passos**: 
+**Próximos passos**: Compilar o runtime do liteRT-LM para o Lineage
 
 **Imagens dos resultados**:
