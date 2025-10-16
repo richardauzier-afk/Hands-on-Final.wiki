@@ -117,6 +117,6 @@ Pesquisa sobre o funcionamento do pipeline de notificações no Android, envolve
 
 
 
-**Próximos passos**: Compilar o runtime do liteRT-LM para o Lineage
+**Próximos passos**: Compilar o runtime do liteRT-LM para o Lineage. Realizar o laboratório 4 e 12
 
 **Imagens dos resultados**:
