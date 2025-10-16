@@ -109,7 +109,9 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 **Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
 
-**Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard)
+**Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard);
+
+Pesquisa sobre o funcionamento do pipeline de notificações no Android, envolvendo os componentes NotificationManager, NotificationManagerService e NotificationPresenter. Foi desenvolvida uma proposta de modificação no NotificationManagerService para agrupar notificações por aplicativo e exibir um resumo com a contagem total de mensagens recebidas. Atualmente, a modificação encontra-se em fase de integração, mas ainda não foi embarcada no dispositivo devido a erros de compilação no AOSP. (Paulo)
 
 **Problemas encontrados e soluções tentadas**: 
 
