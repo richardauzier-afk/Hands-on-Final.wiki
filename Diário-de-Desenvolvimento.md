@@ -164,9 +164,9 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 
 ## 17/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Júlia.
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Júlia, Leila Caroline.
 
-**Resumo do trabalho**: 
+**Resumo do trabalho**: Leitura e estudo do manager de notificações
 
 
 **Problemas encontrados e soluções tentadas**: 
