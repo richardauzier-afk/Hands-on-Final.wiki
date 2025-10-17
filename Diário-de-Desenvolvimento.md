@@ -124,6 +124,43 @@ Criação de um sistema para incorporar o comando de inferência no AOSP. (Richa
 **Imagens dos resultados**:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c94161b5-bcc5-4239-aa89-1e02ba135542" />
 
+**Problemas encontrados**: 
+
+Tudo é muito específico para conseguir rodar a LLM com Bazel.
+
+`Starting local Bazel server and connecting to it...`
+`INFO: Reading 'startup' options from /home/devtitans-1/LiteRT-LM/.bazelrc: --windows_enable_symlinks`
+`INFO: Options provided by the client:`
+`Inherited 'common' options: --isatty=1 --terminal_columns=115`
+`INFO: Reading rc options for 'build' from /home/devtitans-1/LiteRT-LM/.bazelrc:`
+`Inherited 'common' options: --experimental_repo_remote_exec --experimental_repo_remote_exec --noenable_bzlmod`
+`INFO: Reading rc options for 'build' from /home/devtitans-1/LiteRT-LM/.bazelrc:`
+`'build' options: --define=resolve_symbols_in_exec=true --repo_env=USE_PYWRAP_RULES=True --copt=-DGRPC_BAZEL_BUILD --host_copt=-DGRPC_BAZEL_BUILD --action_env=GRPC_BAZEL_RUNTIME=1 --repo_env=PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=upb --action_env=PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=upb --repo_env=RULES_PYTHON_ENABLE_PYSTAR=0 --define framework_shared_object=true --define tsl_protobuf_header_only=true --define=allow_oversize_protos=true --spawn_strategy=standalone -c opt --announce_rc --define=grpc_no_ares=true --noincompatible_remove_legacy_whole_archive --features=-force_no_whole_archive --host_features=-force_no_whole_archive --enable_platform_specific_config --define=with_xla_support=true --config=short_logs --experimental_cc_shared_library --experimental_link_static_libraries_once=false --incompatible_enforce_config_setting_visibility --config=v2 --config=litert_prefixes`
+`INFO: Found applicable config definition build:short_logs in file /home/devtitans-1/LiteRT-LM/.bazelrc: --output_filter=DONT_MATCH_ANYTHING`
+`INFO: Found applicable config definition build:v2 in file /home/devtitans-1/LiteRT-LM/.bazelrc: --define=tf_api_version=2 --action_env=TF2_BEHAVIOR=1`
+`INFO: Found applicable config definition build:litert_prefixes in file /home/devtitans-1/LiteRT-LM/.bazelrc: --define=litert_prefixes=external/org_tensorflow/`
+`INFO: Found applicable config definition build:linux in file /home/devtitans-1/LiteRT-LM/.bazelrc: --action_env=CC=clang --action_env=CXX=clang++ --host_copt=-w --copt=-Wno-all --copt=-Wno-extra --copt=-Wno-deprecated --copt=-Wno-deprecated-declarations --copt=-Wno-ignored-attributes --copt=-Wno-array-bounds --copt=-Wunused-result --copt=-Werror=unused-result --copt=-Wswitch --copt=-Werror=switch --copt=-Wno-gnu-offsetof-extensions --define=PREFIX=/usr --define=LIBDIR=$(PREFIX)/lib --define=INCLUDEDIR=$(PREFIX)/include --define=PROTOBUF_INCLUDE_PATH=$(PREFIX)/include --cxxopt=-std=c++20 --host_cxxopt=-std=c++20 --config=dynamic_kernels --experimental_guard_against_concurrent_changes --copt=-mavx2`
+`INFO: Found applicable config definition build:dynamic_kernels in file /home/devtitans-1/LiteRT-LM/.bazelrc: --define=dynamic_loaded_kernels=true --copt=-DAUTOLOAD_DYNAMIC_KERNELS`
+`DEBUG: /home/devtitans-1/.cache/bazel/_bazel_devtitans-1/52eb035e06286f460eeccf2f8231df3c/external/local_xla/third_party/py/python_repo.bzl:156:14:`
+`HERMETIC_PYTHON_VERSION variable was not set correctly, using default version.`
+`Python 3.10 will be used.`
+`To select Python version, either set HERMETIC_PYTHON_VERSION env variable in`
+`your shell:`
+`export HERMETIC_PYTHON_VERSION=3.12`
+`OR pass it as an argument to bazel command directly or inside your .bazelrc`
+`file:`
+`--repo_env=HERMETIC_PYTHON_VERSION=3.12`
+`DEBUG: /home/devtitans-1/.cache/bazel/_bazel_devtitans-1/52eb035e06286f460eeccf2f8231df3c/external/local_xla/third_party/py/python_repo.bzl:82:14: !!!Using pywrap rules instead of directly creating .so objects!!!`
+`DEBUG: /home/devtitans-1/.cache/bazel/_bazel_devtitans-1/52eb035e06286f460eeccf2f8231df3c/external/local_xla/third_party/py/python_repo.bzl:87:10:`
+`=============================`
+`Hermetic Python configuration:`
+`Version: "3.10"`
+`Kind: ""`
+`Interpreter: "default" (provided by rules_python)`
+`Requirements_lock label: "@python_version_repo//:requirements_lock_3_10.txt"`
+`=====================================`
+`DEBUG: /home/devtitans-1/.cache/bazel/_bazel_devtitans-1/52eb035e06286f460eeccf2f8231df3c/external/org_tensorflow/third_party/repo.bzl:132:14:`
+`Warning: skipping import of repository 'build_bazel_apple_support' because it alr`
 
 ## 17/10/2025
 
