@@ -115,17 +115,19 @@ Pesquisa sobre o funcionamento do pipeline de notificações no Android, envolve
 
 Criação de um sistema para incorporar o comando de inferência no AOSP. (Richard, Laiana e Sarah)
 
-**Problemas encontrados e soluções tentadas**: A runtime está compilada para a arquitetura ARM64, precisamos compilar para o Lineage.
+**Problemas encontrados e soluções tentadas**: Testar o novo servico no lineage
 
 
 
 **Próximos passos**: Realizar o laboratório 4 e 12
 
 **Imagens dos resultados**:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c94161b5-bcc5-4239-aa89-1e02ba135542" />
+
 
 ## 17/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
 
 **Resumo do trabalho**: 
 
