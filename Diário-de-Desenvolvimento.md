@@ -27,7 +27,7 @@
 
 ## 03/10/2025
 
-**Presentes**: Laiana Pinho, Leila Caroline, Paulo Tiago e Sara Júlia
+**Presentes**: Laiana Pinho, Leila Caroline, Paulo Tiago e Sarah Júlia
 
 **Resumo do trabalho**: 
 
@@ -58,7 +58,7 @@
 
 ## 08/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Júlia
 
 **Resumo do trabalho**: 
 - Testes com a Biblioteca LiteRT-LM
@@ -107,7 +107,7 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 ## 15/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Julia
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Júlia
 
 **Resumo do trabalho**: Leitura e estudo do manager de notificações (Richard);
 
@@ -164,7 +164,7 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 
 ## 17/10/2025
 
-**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho
+**Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Sarah Júlia.
 
 **Resumo do trabalho**: 
 
