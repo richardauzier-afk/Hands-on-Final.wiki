@@ -122,3 +122,16 @@ Criação de um sistema para incorporar o comando de inferência no AOSP. (Richa
 **Próximos passos**: Compilar o runtime do liteRT-LM para o Lineage. Realizar o laboratório 4 e 12
 
 **Imagens dos resultados**:
+
+## 17/10/2025
+
+**Presentes**: 
+
+**Resumo do trabalho**: 
+
+
+**Problemas encontrados e soluções tentadas**: 
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
