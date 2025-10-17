@@ -113,7 +113,9 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 Pesquisa sobre o funcionamento do pipeline de notificações no Android, envolvendo os componentes NotificationManager, NotificationManagerService e NotificationPresenter. Foi desenvolvida uma proposta de modificação no NotificationManagerService para agrupar notificações por aplicativo e exibir um resumo com a contagem total de mensagens recebidas. Atualmente, a modificação encontra-se em fase de integração, mas ainda não foi embarcada no dispositivo devido a erros de compilação no AOSP. (Paulo)
 
-**Problemas encontrados e soluções tentadas**: 
+Criação de um sistema para incorporar o comando de inferência no AOSP. (Richard, Laiana e Sarah)
+
+**Problemas encontrados e soluções tentadas**: A runtime está compilada para a arquitetura ARM64, precisamos compilar para o Lineage.
 
 
 
