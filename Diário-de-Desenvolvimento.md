@@ -125,7 +125,7 @@ Criação de um sistema para incorporar o comando de inferência no AOSP. (Richa
 
 ## 17/10/2025
 
-**Presentes**: 
+**Presentes**: Richard Auzier, Paulo Araujo
 
 **Resumo do trabalho**: 
 
