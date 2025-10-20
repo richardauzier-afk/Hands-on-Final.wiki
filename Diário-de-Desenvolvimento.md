@@ -177,7 +177,7 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 
 ## 20/10/2025
 
-**Presentes**: Richard Auzier, Laiana de Pinho
+**Presentes**: Richard Auzier, Laiana de Pinho, Paulo Araújo, Sarah Julia, Leila Caroline 
 
 **Resumo do trabalho**:
 
