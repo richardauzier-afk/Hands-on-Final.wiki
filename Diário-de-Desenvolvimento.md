@@ -174,3 +174,16 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 **Próximos passos**:
 
 **Imagens dos resultados**:
+
+## 20/10/2025
+
+**Presentes**: Richard Auzier, Laiana de Pinho
+
+**Resumo do trabalho**:
+
+
+**Problemas encontrados e soluções tentadas**: 
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
