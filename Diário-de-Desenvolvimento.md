@@ -195,7 +195,7 @@ Garantir que o import corresponde ao pacote declarado.
 
 ## 22/10/2025
 
-**Presentes**: Laiana de Pinho, Paulo Araújo 
+**Presentes**: Laiana de Pinho, Paulo Araújo, Leila Caroline 
 
 **Resumo do trabalho**:
 Paulo: Teste do metodo postSummaryNotification, de NotificationListener.java
