@@ -205,7 +205,7 @@ Este teste serviu para validar o metodo postSummaryNotification, adicionado em N
 
 
 
-**Próximos passos**: testar o resumo diretamente na barra de notificacao do aplicativo (atualmente o resumo eh feito diretamente na camada de sistema).
+**Próximos passos**: testar o resumo diretamente na barra de notificacao do aplicativo (atualmente o resumo é feito diretamente na camada de sistema).
 
 **Imagens dos resultados**:
 ![summaryNotification](https://github.com/user-attachments/assets/e1471140-d10b-48de-b4e3-9f4ee0753f24)
