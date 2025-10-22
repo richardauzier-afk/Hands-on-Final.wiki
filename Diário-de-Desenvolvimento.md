@@ -198,15 +198,14 @@ Garantir que o import corresponde ao pacote declarado.
 **Presentes**: Laiana de Pinho, Paulo Araújo 
 
 **Resumo do trabalho**:
-Laiana: Modificação do HelloJavaLib para colocar o prompt de Resumo para o Modelo Gemma.
-Modificação do NotificationListener para colocar o processo do sistema de resumo de IA dentro do fluxo de notificações do Android. 
+Paulo: Teste do metodo postSummaryNotification, de NotificationListener.java
+Este teste serviu para validar o metodo postSummaryNotification, adicionado em NotificationListener.java, o qual seria responsavel por juntar (resumir) notificacoes de um mesmo aplicativo, a fim de demonstracao de manipulacao dos metodos responsaveis pelas notificacoes na interface grafica do android. O teste foi bem sucessedido, como pode ser comprovado na imagem abaixo, e pelos logcats da aplicacao.
 
 **Problemas encontrados e soluções tentadas**: 
-Laiana: Problema 1: Ao tentar compilar o SystemUI após adicionar a dependência da HelloJavaLib no `Android.bp`, o compilador não conseguia encontrar a classe. Solução: Copiar o arquivo `HelloJavaLib.java` **diretamente para dentro** do código-fonte do SystemUI, logo HelloJavaLib compilada junto com SystemUI no mesmo módulo, eliminando problemas de visibilidade entre partições.
-Problema 2: Conflito de Pacote Java. No diretório físico estava hello_java_lib (com underscore) e no pacote java havia declarado: package br.edu.ufam.icomp.devtitans.hellojavalib; (sem underscore) Solução: Criar diretório com nome correto: hellojavalib/ (sem underscore) e 
-Garantir que o import corresponde ao pacote declarado.
 
 
-**Próximos passos**: Testar a nova Biblioteca
+
+**Próximos passos**: testar o resumo diretamente na barra de notificacao do aplicativo (atualmente o resumo eh feito diretamente na camada de sistema).
 
 **Imagens dos resultados**:
+![summaryNotification](https://github.com/user-attachments/assets/e1471140-d10b-48de-b4e3-9f4ee0753f24)
