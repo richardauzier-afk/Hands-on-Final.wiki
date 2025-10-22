@@ -180,10 +180,15 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 **Presentes**: Richard Auzier, Laiana de Pinho, Paulo Araújo, Sarah Julia, Leila Caroline 
 
 **Resumo do trabalho**:
-
+Laiana: Modificação do HelloJavaLib para colocar o prompt de Resumo para o Modelo Gemma.
+Modificação do NotificationListener para colocar o processo do sistema de resumo de IA dentro do fluxo de notificações do Android. 
 
 **Problemas encontrados e soluções tentadas**: 
+Laiana: Problema 1: Ao tentar compilar o SystemUI após adicionar a dependência da HelloJavaLib no `Android.bp`, o compilador não conseguia encontrar a classe. Solução: Copiar o arquivo `HelloJavaLib.java` **diretamente para dentro** do código-fonte do SystemUI, logo HelloJavaLib compilada junto com SystemUI no mesmo módulo, eliminando problemas de visibilidade entre partições.
+Problema 2: Conflito de Pacote Java. No diretório físico estava hello_java_lib (com underscore) e no pacote java havia declarado: package br.edu.ufam.icomp.devtitans.hellojavalib; (sem underscore) Solução: Criar diretório com nome correto: hellojavalib/ (sem underscore) e 
+Garantir que o import corresponde ao pacote declarado.
 
-**Próximos passos**:
+
+**Próximos passos**: Testar a nova Biblioteca
 
 **Imagens dos resultados**:
