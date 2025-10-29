@@ -195,7 +195,7 @@ Garantir que o import corresponde ao pacote declarado.
 
 ## 22/10/2025
 
-**Presentes**: Laiana de Pinho, Paulo Araújo, Leila Caroline 
+**Presentes**: Laiana de Pinho, Paulo Araújo, Leila Caroline, Sarah Julia
 
 **Resumo do trabalho**:
 Paulo: Teste do metodo postSummaryNotification, de NotificationListener.java
@@ -209,3 +209,18 @@ Este teste serviu para validar o metodo postSummaryNotification, adicionado em N
 
 **Imagens dos resultados**:
 ![summaryNotification](https://github.com/user-attachments/assets/e1471140-d10b-48de-b4e3-9f4ee0753f24)
+
+## 29/10/2025
+
+**Presentes**: Laiana de Pinho, Sarah Julia, Richard Auzier
+
+**Resumo do trabalho**:
+
+
+**Problemas encontrados e soluções tentadas**: 
+Problemas com Policy por causa do exec, porque compilamos somente o binario.
+A solucao que usamos foi alterar a politica de seguranca o audit2allow.
+Alteramos os arquivos: domain.te
+Caminho: system/sepolicy/
+
+**Próximos passos**: 
