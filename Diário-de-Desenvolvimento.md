@@ -224,3 +224,16 @@ Alteramos os arquivos: domain.te
 Caminho: system/sepolicy/
 
 **Próximos passos**: 
+
+
+## 31/10/2025
+
+**Presentes**: Laiana de Pinho, Paulo Araujo , Richard Auzier
+
+**Resumo do trabalho**:
+
+
+**Problemas encontrados e soluções tentadas**: 
+
+
+**Próximos passos**:
