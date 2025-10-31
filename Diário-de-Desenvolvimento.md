@@ -223,6 +223,9 @@ A solucao que usamos foi alterar a politica de seguranca o audit2allow.
 Alteramos os arquivos: domain.te
 Caminho: system/sepolicy/
 
+**Imagens dos resultados**:
+<img width="711" height="520" alt="audit2allow" src="https://github.com/user-attachments/assets/d0b1dd95-945c-45ef-b161-a5fe34e9f17d" />
+
 **Próximos passos**: 
 
 
