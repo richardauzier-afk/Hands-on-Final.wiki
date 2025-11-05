@@ -233,7 +233,24 @@ Caminho: system/sepolicy/
 
 **Presentes**: Laiana de Pinho, Paulo Araujo , Richard Auzier
 
-**Resumo do trabalho**:
+**Resumo do trabalho**: Laiana e Paulo:
+Integração da biblioteca do Hello_Java_Lib com o Notification Listener da SustemUi noto MotoG100.
+
+
+**Problemas encontrados e soluções tentadas**: 
+Problemas de permissão para executar a pasta da inferência no MotoG100.
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/26aaafc1-634a-405b-a179-9add5514a786" />
+
+## 03/11/2025
+
+**Presentes**: Laiana de Pinho, Paulo Araujo , Richard Auzier
+
+**Resumo do trabalho**: Laiana e Paulo: 
+Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Java_Lib com o Notification Listener.
 
 
 **Problemas encontrados e soluções tentadas**: 
