@@ -257,3 +257,14 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 
 
 **Próximos passos**:
+
+## 03/11/2025
+
+**Presentes**: Richard Auzier
+
+**Resumo do trabalho**: Richard: Slides
+
+**Problemas encontrados e soluções tentadas**: 
+
+
+**Próximos passos**:
