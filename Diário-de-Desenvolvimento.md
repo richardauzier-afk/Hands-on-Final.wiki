@@ -258,7 +258,7 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 
 **Próximos passos**:
 
-## 03/11/2025
+## 05/11/2025
 
 **Presentes**: Richard Auzier
 
