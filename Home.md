@@ -1,5 +1,13 @@
 ## Seja bem vinda(o) à nossa wiki do projeto final! 
 
+### Integrantes da equipe e suas funções
+
+- **Leila Caroline**: Engenheira de Integração de Notificações
+- **Laiana Pinho**: Engenheira de ML e Protótipo
+- **Paulo Araujo**: Engenheiro de Testes e Desempenho
+- **Sarah Julia**: Engenheira de Build System
+- **Richard Auzier**: Engenheiro de Serviço de Sistema
+
 ### Visão geral do projeto
 
 - **Proposta:** Desenvolvimento de uma funcionalidade
@@ -10,11 +18,6 @@ somente de forma padrão, mas também irá gerar resumos
 concisos, destacando as partes mais importantes e relevantes
 da mensagem, sem sobrecarregar a interface.
 
-### Integrantes da equipe e suas funções
+## Biblioteca do LiteRT-LM
 
-- **Leila Caroline**: Engenheira de Integração de Notificações
-- **Laiana Pinho**: Engenheira de ML e Protótipo
-- **Paulo Araujo**: Engenheiro de Testes e Desempenho
-- **Sarah Julia**: Engenheira de Build System
-- **Richard Auzier**: Engenheiro de Serviço de Sistema
 
