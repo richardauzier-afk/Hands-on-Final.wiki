@@ -284,3 +284,18 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 
 **Imagens dos resultados**:
 <img width="942" height="1016" alt="system_data_file_error" src="https://github.com/user-attachments/assets/cf0d48ae-778b-4844-bcb7-a3069229e9fe" />
+
+## 12/11/2025
+
+**Presentes**: Paulo, Laiana, Sara
+
+**Resumo do trabalho**: 
+Laiana: Criacao de um novo aplicativo de teste
+
+**Problemas encontrados e soluções tentadas**: 
+
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
+![photo_4947469710299695961_y](https://github.com/user-attachments/assets/a0768b23-e8d2-4b46-92d7-7bc4a4534bf0)
