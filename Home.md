@@ -20,4 +20,6 @@ da mensagem, sem sobrecarregar a interface.
 
 ## Biblioteca do LiteRT-LM
 
+![comando](<img width="1289" height="729" alt="comando" src="https://github.com/user-attachments/assets/388c79b0-7aa5-4fa3-98d4-cd27cdafd5f8" />)
 
+[vídeo](https://drive.google.com/file/d/1sgk-s0Xc1Z-R6dWA2Xfd6FpYOYFUun7s/view?usp=drive_link)
