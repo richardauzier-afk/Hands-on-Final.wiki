@@ -290,7 +290,7 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 **Presentes**: Paulo, Laiana, Sara
 
 **Resumo do trabalho**: 
-Laiana: Criacao de um novo aplicativo de teste
+Laiana: Criação de um novo aplicativo de teste que permite criar notificações personalizadas na barra de status do Android com qualquer texto que colocarmos.
 
 **Problemas encontrados e soluções tentadas**: 
 
