@@ -67,7 +67,7 @@
 **Problemas encontrados e soluções tentadas**:
 1. Faltavam Pastas de Bibliotecas Externas. Solução: Removemos essas bibliotecas do Android.bp por enquanto.
 2. O git clone só trouxe bibliotecas ARM64, faltavam as bibliotecas x86_64 que nao estavam sendo encontradas durante o build. Solução: Baixamos o ZIP com as bibliotecas x86_64 do GitHub e copiamos para a pasta litert-lm dentro do aosp.
-3. Sistema Tentava Compilar para o Computador (Host). Solução: Direcionamos a compilaçao so para o Android, não para Linux.
+3. Sistema Tentava Compilar para o Computador (Host). Solução: Direcionamos a compilação so para o Android, não para Linux.
 
 **Próximos passos**: Validar a presença da biblioteca no sistema de arquivos do emulador via ADB shell.
 
@@ -81,7 +81,7 @@
 
 **Presentes**: Richard Auzier, Paulo Araujo, Laiana de Pinho, Leila Caroline, Sarah Júlia
 
-**Resumo do trabalho**: Continuação da Integração a biblioteca LiteRT-LM ao sistema de build do Android (Soong), aparentemente o build nao funcionou no dia 08/10/2025
+**Resumo do trabalho**: Continuação da integração a biblioteca LiteRT-LM ao sistema de build do Android (Soong), aparentemente o build nao funcionou no dia 08/10/2025
 
 Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu compilar a biblioteca LiteRT em uma máquina Linux para a arquitetura do Android (ARM-64). O arquivo compilado foi inserido no Android e conseguimos realizar a inferência diretamente no celular. 
 
@@ -97,7 +97,7 @@ Dado os problemas encontrados com o Abseil, o nosso orientador Diogo decidiu com
 
 **Presentes**: Richard Auzier, Leila Caroline
 
-**Resumo do trabalho**: Leitura e estudo do manager de notificações
+**Resumo do trabalho**: Leitura e estudo do Manager de notificações
 
 **Problemas encontrados e soluções tentadas**: 
 
@@ -180,11 +180,13 @@ Tudo é muito específico para conseguir rodar a LLM com Bazel.
 **Presentes**: Richard Auzier, Laiana de Pinho, Paulo Araújo, Sarah Julia, Leila Caroline 
 
 **Resumo do trabalho**:
-Laiana: Modificação do HelloJavaLib para colocar o prompt de Resumo para o Modelo Gemma.
+Laiana: Modificação do HelloJavaLib para colocar o prompt de resumo para o Modelo Gemma.
 Modificação do NotificationListener para colocar o processo do sistema de resumo de IA dentro do fluxo de notificações do Android. 
 
 **Problemas encontrados e soluções tentadas**: 
-Laiana: Problema 1: Ao tentar compilar o SystemUI após adicionar a dependência da HelloJavaLib no `Android.bp`, o compilador não conseguia encontrar a classe. Solução: Copiar o arquivo `HelloJavaLib.java` **diretamente para dentro** do código-fonte do SystemUI, logo HelloJavaLib compilada junto com SystemUI no mesmo módulo, eliminando problemas de visibilidade entre partições.
+Laiana: Problema 1: Ao tentar compilar o SystemUI após adicionar a dependência da HelloJavaLib no `Android.bp`, o compilador não conseguia encontrar a classe. 
+
+**Solução**: Copiar o arquivo `HelloJavaLib.java` **diretamente para dentro** do código-fonte do SystemUI, logo HelloJavaLib compilada junto com SystemUI no mesmo módulo, eliminando problemas de visibilidade entre partições.
 Problema 2: Conflito de Pacote Java. No diretório físico estava hello_java_lib (com underscore) e no pacote java havia declarado: package br.edu.ufam.icomp.devtitans.hellojavalib; (sem underscore) Solução: Criar diretório com nome correto: hellojavalib/ (sem underscore) e 
 Garantir que o import corresponde ao pacote declarado.
 
@@ -198,14 +200,14 @@ Garantir que o import corresponde ao pacote declarado.
 **Presentes**: Laiana de Pinho, Paulo Araújo, Leila Caroline, Sarah Julia
 
 **Resumo do trabalho**:
-Paulo: Teste do metodo postSummaryNotification, de NotificationListener.java
-Este teste serviu para validar o metodo postSummaryNotification, adicionado em NotificationListener.java, o qual seria responsavel por juntar (resumir) notificacoes de um mesmo aplicativo, a fim de demonstracao de manipulacao dos metodos responsaveis pelas notificacoes na interface grafica do android. O teste foi bem sucessedido, como pode ser comprovado na imagem abaixo, e pelos logcats da aplicacao.
+Paulo: Teste do método _postSummaryNotification_, de _NotificationListener.java_
+Este teste serviu para validar o método _postSummaryNotification_, adicionado em _NotificationListener.java_, o qual seria responsável por juntar (resumir) notificações de um mesmo aplicativo, a fim de demonstração de manipulação dos métodos responsáveis pelas notificações na interface gráfica do Android. O teste foi bem sucedido, como pode ser comprovado na imagem abaixo e pelos logcats da aplicação.
 
 **Problemas encontrados e soluções tentadas**: 
 
 
 
-**Próximos passos**: testar o resumo diretamente na barra de notificacao do aplicativo (atualmente o resumo é feito diretamente na camada de sistema).
+**Próximos passos**: Testar o resumo diretamente na barra de notificação do aplicativo (atualmente o resumo é feito diretamente na camada de sistema).
 
 **Imagens dos resultados**:
 ![summaryNotification](https://github.com/user-attachments/assets/e1471140-d10b-48de-b4e3-9f4ee0753f24)
@@ -218,8 +220,8 @@ Este teste serviu para validar o metodo postSummaryNotification, adicionado em N
 
 
 **Problemas encontrados e soluções tentadas**: 
-Problemas com Policy por causa do exec, porque compilamos somente o binario.
-A solucao que usamos foi alterar a politica de seguranca o audit2allow.
+Problemas com Policy por causa do exec, porque compilamos somente o binário.
+A solução que usamos foi alterar a política de segurança o audit2allow.
 Alteramos os arquivos: domain.te
 Caminho: system/sepolicy/
 
@@ -234,7 +236,7 @@ Caminho: system/sepolicy/
 **Presentes**: Laiana de Pinho, Paulo Araujo , Richard Auzier
 
 **Resumo do trabalho**: Laiana e Paulo:
-Integração da biblioteca do Hello_Java_Lib com o Notification Listener da SustemUi noto MotoG100.
+Integração da biblioteca do _Hello_Java_Lib_ com o Notification Listener da SustemUi no MotoG100.
 
 
 **Problemas encontrados e soluções tentadas**: 
