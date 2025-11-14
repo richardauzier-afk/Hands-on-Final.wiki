@@ -41,7 +41,53 @@ No nosso sistema, o LiteRT-LM é responsável por:
 
 Essa arquitetura elimina a necessidade de serviços online e garante que o resumo seja gerado mesmo sem internet.
 
+## Obtenção do Código Fonte
 
+Para iniciar o trabalho com o LiteRT-LM, foi realizado o processo de clonagem do repositório oficial seguido pela preparação do ambiente local com base na versão estável mais recente.
+
+Primeiro, o repositório principal foi clonado diretamente do GitHub, permitindo acesso completo ao código fonte:
+
+`git clone https://github.com/google-ai-edge/LiteRT-LM.git`
+`cd LiteRT-LM`
+
+
+Em seguida, foram buscadas as tags disponíveis no repositório remoto. 
+
+git fetch --tags
+
+
+Com as tags atualizadas, foi selecionada a tag correspondente à versão estável mais recente. A partir dela, foi criada uma nova branch local destinada ao desenvolvimento. Essa versao precisou ser alterada com alguns arquivos da main para funcionar.
+
+`git checkout -b <minha-branch> <tag-da-release, ex. "v0.7.0">`
+
+
+Após esse processo, o ambiente local ficou configurado em uma branch própria derivada diretamente da versão estável do projeto.
+
+## Instalação do Bazel
+
+O projeto LiteRT-LM depende do Bazel para compilação e gerenciamento de build. A versão necessária é a 7.6.1, conforme definida na documentacao oficial.
+
+## Deploy para Linux 
+
+No Linux, o clang é utilizado para construir o LiteRT-LM. O objetivo é compilar o executável litert_lm_main, uma ferramenta de linha de comando, para rodar modelos na CPU.
+
+Baixar o modelo: Antes de começar, é necessário fazer o download do arquivo .litertlm na seção de Modelos Suportados e Performance.
+
+Definir o caminho do modelo:
+
+export MODEL_PATH=<caminho para seu arquivo .litertlm>
+
+
+Compilar o binário:
+
+bazel build //runtime/engine:litert_lm_main
+
+
+Executar o binário para rodar o modelo na CPU:
+
+`bazel-bin/runtime/engine/litert_lm_main \  
+     --backend=cpu \  
+     --model_path=$MODEL_PATH`
 
 <img width="1289" height="729" alt="comando" src="https://github.com/user-attachments/assets/b0fd7817-6e2c-4717-8131-be9462fe581a" />
 
