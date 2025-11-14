@@ -53,7 +53,7 @@ Primeiro, o repositório principal foi clonado diretamente do GitHub, permitindo
 
 Em seguida, foram buscadas as tags disponíveis no repositório remoto. 
 
-git fetch --tags
+`git fetch --tags`
 
 
 Com as tags atualizadas, foi selecionada a tag correspondente à versão estável mais recente. A partir dela, foi criada uma nova branch local destinada ao desenvolvimento. Essa versao precisou ser alterada com alguns arquivos da main para funcionar.
