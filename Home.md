@@ -122,3 +122,5 @@ Essas ações são bloqueadas por padrão, então precisávamos ajustar as permi
 ## Referências
 
 https://github.com/google-ai-edge/LiteRT-LM
+https://bazel.build/install
+https://man7.org/linux/man-pages/man1/audit2why.1.html
