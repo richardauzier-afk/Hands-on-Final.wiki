@@ -85,15 +85,21 @@ bazel build //runtime/engine:litert_lm_main
 
 Executar o binário para rodar o modelo na CPU:
 
-`bazel-bin/runtime/engine/litert_lm_main \  
-     --backend=cpu \  
-     --model_path=$MODEL_PATH`
+`bazel-bin/runtime/engine/litert_lm_main \` <br>
+     `--backend=cpu \` <br>
+     `--model_path=$MODEL_PATH` <br>
+
 
 <img width="1289" height="729" alt="comando" src="https://github.com/user-attachments/assets/b0fd7817-6e2c-4717-8131-be9462fe581a" />
 
 ## Alterações na biblioteca com a versão principal
 
 Realizamos modificações na versão v0.7.0, especialmente no arquivo principal (main), para garantir que consegueríamos utilizar. 
+
+
+<img width="771" height="987" alt="parte1" src="https://github.com/user-attachments/assets/d099d663-90b0-4ece-9351-7a50ff2d39e4" />
+
+<img width="720" height="674" alt="parteee2" src="https://github.com/user-attachments/assets/29293ac4-59c4-4d9f-9164-75e71651b45a" />
 
 <img width="1105" height="839" alt="teste" src="https://github.com/user-attachments/assets/6b70ad8f-96a9-4299-b267-855b8b5b3886" />
 
@@ -121,6 +127,6 @@ Essas ações são bloqueadas por padrão, então precisávamos ajustar as permi
 
 ## Referências
 
-https://github.com/google-ai-edge/LiteRT-LM
-https://bazel.build/install
-https://man7.org/linux/man-pages/man1/audit2why.1.html
+https://github.com/google-ai-edge/LiteRT-LM <br>
+https://bazel.build/install <br>
+https://man7.org/linux/man-pages/man1/audit2why.1.html <br>
