@@ -301,3 +301,20 @@ Paulo: Testes de refinamento com a LLM;
 
 **Imagens dos resultados**:
 ![photo_4947469710299695961_y](https://github.com/user-attachments/assets/a0768b23-e8d2-4b46-92d7-7bc4a4534bf0)
+
+## 17/11/2025
+
+**Presentes**: Paulo, Laiana, Sarah, Richard
+
+**Resumo do trabalho**: 
+Laiana e Paulo: Refinamento da Saída de Resumo: Ajustes na HelloJavaLib para melhorar a qualidade/precisão do resumo gerado pelo modelo.
+Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
+
+
+**Problemas encontrados e soluções tentadas**: O modelo possui um limite de tokens (ou context window) e, por isso, não suporta um grande volume de instruções e parâmetros via prompt.
+
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
+<img width="549" height="1280" alt="image" src="https://github.com/user-attachments/assets/44d639f7-1b7f-486f-8a39-755b55ef40b6" />
