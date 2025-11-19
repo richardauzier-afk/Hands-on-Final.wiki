@@ -326,7 +326,7 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 
 **Resumo do trabalho**: 
 
-Paulo: Testes de refinamento com a LLM;
+
 
 **Problemas encontrados e soluções tentadas**: 
 
