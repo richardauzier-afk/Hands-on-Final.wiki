@@ -320,12 +320,13 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 <img width="549" height="1280" alt="image" src="https://github.com/user-attachments/assets/44d639f7-1b7f-486f-8a39-755b55ef40b6" />
 
 
-## 12/11/2025
+## 19/11/2025
 
-**Presentes**: Paulo, Laiana, Richard
+**Presentes**: Paulo, Laiana, Richard, Sarah
 
 **Resumo do trabalho**: 
-
+Laiana e Paulo: Continuação do Refinamento da Saída de Resumo: Ajustes na HelloJavaLib para melhorar a qualidade/precisão do resumo gerado pelo modelo.
+Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 
 
 **Problemas encontrados e soluções tentadas**: 
