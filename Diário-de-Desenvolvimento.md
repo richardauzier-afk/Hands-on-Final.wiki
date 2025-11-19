@@ -318,3 +318,20 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 
 **Imagens dos resultados**:
 <img width="549" height="1280" alt="image" src="https://github.com/user-attachments/assets/44d639f7-1b7f-486f-8a39-755b55ef40b6" />
+
+
+## 12/11/2025
+
+**Presentes**: Paulo, Laiana, Richard
+
+**Resumo do trabalho**: 
+
+Paulo: Testes de refinamento com a LLM;
+
+**Problemas encontrados e soluções tentadas**: 
+
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
+
