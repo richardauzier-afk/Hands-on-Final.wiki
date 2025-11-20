@@ -125,6 +125,31 @@ O LiteRT-LM executa operações que não fazem parte das políticas padrão do A
 
 Essas ações são bloqueadas por padrão, então precisávamos ajustar as permissões sem comprometer a segurança.
 
+## AOSP - Notification listening - servico de monitoramento
+Criacao do hello javalib --> instancionado no notification listening
+o hellojava lib chama o liteRT
+recompila o aosp
+gerar imagm
+entrar no ambiente
+compilar -> gerou a imagem do aosp para embarcar no aparelho
+
+## Como embarcar (passo a passo)
+colocar o celular no modo recovery
+adb reboot 
+e embarca no celular com o comando com o zip da imagem
+`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip`
+
+## Gerador de notificacoes
+
+##  Implementacao
+
+O objetivo principal é modificar o sistema operacional para interceptar notificacoes e processá-las. A lógica principal reside em duas partes do AOSP:
+###  Notification Listener (NotificationManagerService.java):
+- Responsável por aglutinar as notificacoes recebidas pelo sistema.
+- Redirecionar os dados para o servico de processamento.
+
+### Servico HelloJavaLib
+
 ## Referências
 
 https://github.com/google-ai-edge/LiteRT-LM <br>
