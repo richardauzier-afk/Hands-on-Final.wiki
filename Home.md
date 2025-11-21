@@ -148,7 +148,40 @@ O objetivo principal é modificar o sistema operacional para interceptar notific
 - Responsável por aglutinar as notificacoes recebidas pelo sistema.
 - Redirecionar os dados para o servico de processamento.
 
-### Servico HelloJavaLib
+### Servico HelloJavaLib:
+- Atua como uma ponte
+- Este serviço é instanciado pelo Notification Listener e é responsável por chamar o LiteRT para gerar o resumo do texto.
+
+Atenção: Qualquer alteração na lógica desses arquivos exige a recompilação completa do módulo ou da imagem do sistema.
+
+## Compilação
+Para gerar a imagem do sistema com as modificações, é necessário preparar o ambiente AOSP e compilar para o target específico
+
+1. Inicializar o ambiente: No terminal, dentro da raiz do código:
+´source build/envsetup.sh´
+
+Em seguida compilar:
+
+´brunch nio´
+
+Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem gerada.
+
+## Instalação
+Após a compilação, o processo de instalação é via adb shell com o aparelho em modo Recovery.
+
+1. Reiniciar em Recovery: Com o celular conectado via USB:
+`adb reboot recovery` <br>
+
+2. Preparar o Dispositivo: Na tela do celular (Recovery Mode LineageOS):
+- Toque em Apply Update.
+- Selecione Apply from ADB.
+
+3. Enviar a Imagem (Sideload): No terminal do computador e embarcar a imagem que tá salva no diretório.
+`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip`
+
+4. Finalizar:
+- Aguardar a transferência
+- No celular, volatar ao menu principal e selecionar em Reboot System Now a opção "yes".
 
 ## Referências
 
