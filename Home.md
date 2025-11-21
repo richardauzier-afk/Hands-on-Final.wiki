@@ -114,7 +114,6 @@ Quando o nosso módulo tentava acessar arquivos de modelo, executar inferência 
 Por que foi necessário?
 
 O LiteRT-LM executa operações que não fazem parte das políticas padrão do Android, como:
-
 - leitura e escrita em diretórios protegidos,
 
 - carregamento de modelos no sistema,
