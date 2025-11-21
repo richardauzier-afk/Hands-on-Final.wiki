@@ -144,11 +144,9 @@ Atenção: Qualquer alteração na lógica desses arquivos exige a recompilaçã
 Para gerar a imagem do sistema com as modificações, é necessário preparar o ambiente AOSP e compilar para o target específico
 
 1. Inicializar o ambiente: No terminal, dentro da raiz do código:
-
 `source build/envsetup.sh` <br>
 
 Em seguida compilar:
-
 `brunch nio`  <br>
 
 Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem gerada.
