@@ -149,7 +149,7 @@ Para gerar a imagem do sistema com as modificações, é necessário preparar o 
 
 Em seguida compilar:
 
-`brunch nio <br>
+`brunch nio`  <br>
 
 Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem gerada.
 
@@ -157,14 +157,14 @@ Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem ge
 Após a compilação, o processo de instalação é via adb shell com o aparelho em modo Recovery.
 
 1. Reiniciar em Recovery: Com o celular conectado via USB:
-`adb reboot recovery` <br>
+<br> `adb reboot recovery` <br>
 
 2. Preparar o Dispositivo: Na tela do celular (Recovery Mode LineageOS):
 - Toque em Apply Update.
 - Selecione Apply from ADB.
 
 3. Enviar a Imagem (Sideload): No terminal do computador e embarcar a imagem que tá salva no diretório.
-`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip` <br>
+<br> `adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip` <br>
 
 4. Finalizar:
 - Aguardar a transferência
