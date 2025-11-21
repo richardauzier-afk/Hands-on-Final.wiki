@@ -47,7 +47,7 @@ Para iniciar o trabalho com o LiteRT-LM, foi realizado o processo de clonagem do
 
 Primeiro, o repositório principal foi clonado diretamente do GitHub, permitindo acesso completo ao código fonte:
 
-`git clone https://github.com/google-ai-edge/LiteRT-LM.git`
+`git clone https://github.com/google-ai-edge/LiteRT-LM.git` <br>
 `cd LiteRT-LM`
 
 
@@ -125,23 +125,9 @@ O LiteRT-LM executa operações que não fazem parte das políticas padrão do A
 
 Essas ações são bloqueadas por padrão, então precisávamos ajustar as permissões sem comprometer a segurança.
 
-## AOSP - Notification listening - servico de monitoramento
-Criacao do hello javalib --> instancionado no notification listening
-o hellojava lib chama o liteRT
-recompila o aosp
-gerar imagm
-entrar no ambiente
-compilar -> gerou a imagem do aosp para embarcar no aparelho
+## Gerador de notificações
 
-## Como embarcar (passo a passo)
-colocar o celular no modo recovery
-adb reboot 
-e embarca no celular com o comando com o zip da imagem
-`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip`
-
-## Gerador de notificacoes
-
-##  Implementacao
+###  Implementação no AOSP: 
 
 O objetivo principal é modificar o sistema operacional para interceptar notificacoes e processá-las. A lógica principal reside em duas partes do AOSP:
 ###  Notification Listener (NotificationManagerService.java):
@@ -158,11 +144,11 @@ Atenção: Qualquer alteração na lógica desses arquivos exige a recompilaçã
 Para gerar a imagem do sistema com as modificações, é necessário preparar o ambiente AOSP e compilar para o target específico
 
 1. Inicializar o ambiente: No terminal, dentro da raiz do código:
-´source build/envsetup.sh´
+`source build/envsetup.sh` <br>
 
 Em seguida compilar:
 
-´brunch nio´
+`brunch nio <br>
 
 Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem gerada.
 
@@ -177,7 +163,7 @@ Após a compilação, o processo de instalação é via adb shell com o aparelho
 - Selecione Apply from ADB.
 
 3. Enviar a Imagem (Sideload): No terminal do computador e embarcar a imagem que tá salva no diretório.
-`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip`
+`adb sideload out/target/product/nio/lineage-21.0-20251117-UNOFFICIAL-nio.zip` <br>
 
 4. Finalizar:
 - Aguardar a transferência
