@@ -146,7 +146,7 @@ Para gerar a imagem do sistema com as modificações, é necessário preparar o 
 <br>`source build/envsetup.sh` <br>
 
 Em seguida compilar:
-<br>`brunch nio`  <br>
+`brunch nio`  <br>
 
 Aguarde até que o terminal exiba a mensagem de sucesso e o caminho da imagem gerada.
 
