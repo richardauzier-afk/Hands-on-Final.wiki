@@ -336,3 +336,19 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 
 **Imagens dos resultados**:
 
+
+## 24/11/2025
+
+**Presentes**: Paulo, Laiana, Richard, Sarah
+
+**Resumo do trabalho**: Organização da wiki e do repositório
+
+
+**Problemas encontrados e soluções tentadas**: 
+
+
+**Próximos passos**:
+
+**Imagens dos resultados**:
+
+
