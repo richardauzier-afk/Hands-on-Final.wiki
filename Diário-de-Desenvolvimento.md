@@ -339,7 +339,7 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 
 ## 24/11/2025
 
-**Presentes**: Paulo, Laiana, Richard, Sarah
+**Presentes**: Paulo, Laiana, Richard, Sarah, Leila
 
 **Resumo do trabalho**: Organização da wiki e do repositório
 
