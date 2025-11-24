@@ -262,9 +262,9 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 
 ## 05/11/2025
 
-**Presentes**: Richard Auzier
+**Presentes**: Richard Auzier, Leila Caroline, Paulo, Laiana, Sara
 
-**Resumo do trabalho**: Richard: Slides
+**Resumo do trabalho**: Criação dos slides, ajustes nos slides, ajustes no cronograma, apresentação.
 
 **Problemas encontrados e soluções tentadas**: 
 
@@ -273,7 +273,7 @@ Tentativa de Resolução de problemas da Integração da biblioteca do Hello_Jav
 
 ## 10/11/2025
 
-**Presentes**: Paulo, Laiana, Sara
+**Presentes**: Paulo, Laiana, Sara, Leila
 
 **Resumo do trabalho**: 
 
