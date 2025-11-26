@@ -342,6 +342,7 @@ Sarah:Revisando a wiki para melhorar a clareza e a estrutura do texto.
 **Presentes**: Paulo, Laiana, Richard, Sarah, Leila
 
 **Resumo do trabalho**: Organização da wiki, do repositório e confecção dos slides
+Leila: Realização dos testes de Performance.
 
 
 **Problemas encontrados e soluções tentadas**: 
