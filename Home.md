@@ -165,6 +165,39 @@ Após a compilação, o processo de instalação é via adb shell com o aparelho
 - Aguardar a transferência
 - No celular, volatar ao menu principal e selecionar em Reboot System Now a opção "yes".
 
+## Testes e Monitoramento
+1. Conecte o celular via USB.
+
+2. Verifique se o dispositivo está conectado:
+
+`adb devices`
+
+3. Envie os scripts para o celular:
+
+`adb push monitor_llm.sh /sdcard/` <br>
+`adb push analisa_monitor_llm.sh /sdcard/`
+
+4. Dê permissão de execução (se necessário):
+
+`adb shell chmod 755 /sdcard/monitor_llm.sh` <br>
+`adb shell chmod 755 /sdcard/analisa_monitor_llm.sh`
+
+5. Rode o monitoramento (Ctrl+C para parar quando quiser):
+
+`adb shell sh /sdcard/monitor_llm.sh`
+
+6. Rode a análise:
+
+`adb shell sh /sdcard/analisa_monitor_llm.sh`
+
+7. Veja o resultado:
+
+`adb shell cat /sdcard/monitor_llm_resultado.txt`
+
+8. (Opcional) Baixe o resultado para o PC:
+
+`adb pull /sdcard/monitor_llm_resultado.txt`
+
 ## Referências
 
 https://github.com/google-ai-edge/LiteRT-LM <br>
